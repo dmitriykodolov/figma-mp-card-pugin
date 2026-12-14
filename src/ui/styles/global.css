@@ -1,0 +1,352 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--figma-color-bg, #f7f8fa);
+  color: var(--figma-color-text, #20242b);
+  font:
+    12px/1.5 Inter,
+    system-ui,
+    sans-serif;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button,
+.file-button {
+  border: 1px solid var(--figma-color-border, #dce0e6);
+  border-radius: 6px;
+  padding: 7px 11px;
+  background: var(--figma-color-bg, #fff);
+  cursor: pointer;
+  white-space: nowrap;
+}
+button:hover,
+.file-button:hover {
+  background: var(--figma-color-bg-hover, #eef1f5);
+}
+button:disabled,
+fieldset:disabled .file-button {
+  opacity: 0.45;
+  cursor: default;
+}
+.primary {
+  background: var(--figma-color-bg-brand, #3c64e4);
+  color: var(--figma-color-text-onbrand, #fff);
+  border-color: transparent;
+}
+.primary:hover {
+  background: var(--figma-color-bg-brand-hover, #3055cc);
+}
+input:not([type="checkbox"]):not([type="file"]),
+select {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  border: 1px solid var(--figma-color-border, #d7dce4);
+  border-radius: 5px;
+  background: var(--figma-color-bg, #fff);
+  padding: 7px 9px;
+  min-height: 33px;
+}
+input[type="checkbox"] {
+  accent-color: var(--figma-color-bg-brand, #3c64e4);
+  margin: 0;
+}
+input[type="color"] {
+  padding: 2px !important;
+}
+label {
+  display: block;
+  margin: 11px 0;
+  color: var(--figma-color-text-secondary, #576171);
+}
+.file-button {
+  display: inline-flex;
+  margin: 0;
+  color: inherit;
+  position: relative;
+  overflow: hidden;
+}
+.file-button input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: inherit;
+}
+.check small {
+  margin-left: auto;
+}
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+header {
+  padding: 18px 22px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--figma-color-border, #e3e7ed);
+}
+h1 {
+  font-size: 22px;
+  letter-spacing: -0.7px;
+  line-height: 1.15;
+  margin: 0;
+  font-weight: 650;
+}
+header p {
+  margin: 3px 0 0;
+  color: var(--figma-color-text-secondary, #758093);
+  font-size: 11px;
+}
+h2 {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  margin: 0 0 8px;
+}
+h3 {
+  font-size: 12px;
+  font-weight: 650;
+  margin: 20px 0 9px;
+}
+.panel h3:first-child {
+  margin-top: 0;
+}
+nav {
+  display: flex;
+  gap: 3px;
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--figma-color-border, #e3e7ed);
+  position: sticky;
+  top: 0;
+  background: var(--figma-color-bg, #f7f8fa);
+  z-index: 2;
+}
+nav button {
+  flex: 1;
+  background: transparent;
+  border-color: transparent;
+  padding: 7px 3px;
+  color: var(--figma-color-text-secondary, #758093);
+}
+nav button.active {
+  background: var(--figma-color-bg-brand-tertiary, #e8edff);
+  color: var(--figma-color-text-brand, #3459cc);
+  font-weight: 600;
+}
+main {
+  padding: 22px;
+  flex: 1;
+}
+section + section {
+  margin-top: 20px;
+}
+.muted,
+small {
+  color: var(--figma-color-text-secondary, #788294);
+  font-size: 11px;
+}
+small {
+  display: block;
+}
+.row {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.row > span:first-of-type {
+  margin-left: auto;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 14px;
+}
+.grid > div {
+  min-width: 0;
+}
+.panel {
+  padding: 15px;
+  margin-top: 16px;
+  border: 1px solid var(--figma-color-border, #e0e5ec);
+  border-radius: 8px;
+  background: var(--figma-color-bg-secondary, #fff);
+}
+.table-wrap {
+  overflow: auto;
+  max-height: 260px;
+  margin: 16px 0;
+  border: 1px solid var(--figma-color-border, #e0e5ec);
+  border-radius: 6px;
+}
+table {
+  border-collapse: collapse;
+  min-width: 100%;
+  text-align: left;
+  font-size: 11px;
+}
+th,
+td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--figma-color-border, #e9edf2);
+  white-space: nowrap;
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+th {
+  font-weight: 600;
+  background: var(--figma-color-bg-secondary, #f0f3f8);
+  position: sticky;
+  top: 0;
+}
+td select {
+  min-width: 100px;
+  margin: 0 !important;
+}
+.items {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0;
+}
+.items li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--figma-color-border, #e7ebf1);
+}
+.items li > button {
+  margin-left: auto;
+}
+.items li > span {
+  overflow-wrap: anywhere;
+}
+.items small {
+  font-size: 10px;
+}
+.selection {
+  border-left: 2px solid var(--figma-color-bg-brand, #3c64e4);
+  padding: 9px 12px;
+  background: var(--figma-color-bg-secondary, #fff);
+  margin: 16px 0;
+}
+.choices {
+  max-height: 220px;
+  overflow: auto;
+  margin: 8px 0 16px;
+}
+.choices .check {
+  padding: 5px 0;
+  margin: 0;
+}
+.message {
+  margin: 12px 20px 0;
+  border-radius: 6px;
+  padding: 10px 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.message button {
+  float: right;
+  padding: 0 6px;
+  border: 0;
+  background: transparent;
+}
+.error {
+  color: var(--figma-color-text-danger, #b33a3a);
+  background: var(--figma-color-bg-danger-tertiary, #fff0f0);
+}
+.notice {
+  background: var(--figma-color-bg-secondary, #eef2f8);
+  color: var(--figma-color-text-secondary, #536079);
+}
+.warning {
+  color: var(--figma-color-text-warning, #976014);
+}
+.diagnostics {
+  padding-left: 17px;
+}
+.diagnostics .error {
+  background: transparent;
+}
+.job {
+  padding: 14px 22px;
+  border-bottom: 1px solid var(--figma-color-border, #e3e7ed);
+}
+progress {
+  width: 100%;
+  height: 5px;
+  accent-color: var(--figma-color-bg-brand, #3c64e4);
+}
+.danger {
+  color: var(--figma-color-text-danger, #b33a3a);
+}
+.empty {
+  text-align: center;
+  padding: 35px 20px;
+  color: var(--figma-color-text-secondary, #7e8795);
+}
+.paths {
+  padding-left: 18px;
+  max-height: 200px;
+  overflow: auto;
+  font: 11px/1.8 monospace;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 10px;
+  max-height: 300px;
+  overflow: auto;
+}
+summary {
+  cursor: pointer;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 11px 22px;
+  border-top: 1px solid var(--figma-color-border, #e3e7ed);
+  color: var(--figma-color-text-tertiary, #8993a3);
+  font-size: 10px;
+}
+:focus-visible {
+  outline: 2px solid var(--figma-color-border-selected, #5676e0);
+  outline-offset: 2px;
+}
+@media (max-width: 440px) {
+  main {
+    padding: 16px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  nav {
+    padding: 7px 5px;
+  }
+  nav button {
+    font-size: 11px;
+  }
+}

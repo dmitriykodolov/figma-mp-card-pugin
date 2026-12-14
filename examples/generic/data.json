@@ -1,0 +1,36 @@
+{
+  "id": "generic-example",
+  "name": "Приглашения",
+  "fields": [
+    {
+      "key": "title",
+      "label": "Заголовок",
+      "type": "string",
+      "required": true
+    },
+    {
+      "key": "subtitle",
+      "label": "Подпись",
+      "type": "string",
+      "required": false
+    }
+  ],
+  "records": [
+    {
+      "id": "0001",
+      "attributes": {
+        "title": "Открытая мастерская",
+        "subtitle": "Суббота, 12:00"
+      },
+      "assets": {}
+    },
+    {
+      "id": "0002",
+      "attributes": {
+        "title": "Вечер идей",
+        "subtitle": "Воскресенье, 18:00"
+      },
+      "assets": {}
+    }
+  ]
+}

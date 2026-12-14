@@ -1,0 +1,40 @@
+{
+  "id": "refacto-example",
+  "name": "РЕ:ФАКТО",
+  "fields": [
+    {
+      "key": "model",
+      "label": "Модель",
+      "type": "string",
+      "required": true
+    },
+    {
+      "key": "main",
+      "label": "Фото",
+      "type": "asset",
+      "required": false
+    },
+    {
+      "key": "blueprint",
+      "label": "Схема",
+      "type": "asset",
+      "required": false
+    }
+  ],
+  "records": [
+    {
+      "id": "PP-SRC-D10-11100",
+      "attributes": {
+        "model": "MODU"
+      },
+      "assets": {
+        "main": {
+          "path": "white/main.png"
+        },
+        "blueprint": {
+          "path": "modu/blueprint.svg"
+        }
+      }
+    }
+  ]
+}
